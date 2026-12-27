@@ -5,7 +5,7 @@
   <p>
     <a href="https://www.linkedin.com/in/muhammad-amien/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="Connect on LinkedIn"></a>
     <a href="https://github.com/sponsors/amiencoy"><img src="https://img.shields.io/badge/GitHub-Sponsor-DB2777?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor my open-source work"></a>
-    <a href="https://lounge.ai/@amiencoy"><img src="https://lounge.ai/api/badge/amiencoy" alt="Muhammad Amien on AI Lounge" height="28"></a>
+    <a href="https://lounge.ai/@amiencoy"><img src="https://lounge.ai/api/badge/amiencoy" alt="Muhammad Amien on AI Lounge"></a>
   </p>
   <p>
     <a href="#what-im-building">Projects</a> ·
